@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Harsa Bhavana</title>
+    
+    <!-- Salin 3 baris Google Fonts dari menu.html jika terpotong saat disalin -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=Lora&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP BAR HIJAU PEKAT -->
+    <div class="gabungan navbar-polos">
+        <div class="foto">
+            <img src="gambar/logo_remove.png" alt="Logo Harsa Bharva">
+            <div class="teks-logo">
+                <h3>Harsa Bharva</h3>
+                <p>Rumah Makan Nusantara</p>
+            </div>
+        </div>
+        <div class="judul">
+            <a href="beranda.html" class="beranda">BERANDA</a>
+            <a href="menu.html" class="menu1">MENU</a>
+            <a href="kontak.html" class="kontak">KONTAK</a>
+            <a href="galery.html" class="galery">GALERY</a>
+        </div>
+    </div>
+
+    <!-- KONTEN UTAMA GALERI (KONSEP 1: BENTO GRID) -->
+    <main class="halaman-galeri-bento">
+        <!-- Header Judul & Ornamen -->
+        <div class="header-galeri-page">
+            <div class="judul-galeri-page-wrap">
+                <img src="gambar/kembang kiri menu remove.png" alt="" class="ornamen-galeri-page">
+                <h1>Galeri Harsa Bhavana</h1>
+                <img src="gambar/kembang kanan menu remove.png" alt="" class="ornamen-galeri-page">
+            </div>
+            <p class="subjudul-galeri-page">&bull; SUASANA HANGAT &amp; MOMEN KEBERSAMAAN &bull;</p>
+        </div>
+
+        <!-- Tab Filter Kategori -->
+        <div class="tab-kategori">
+            <button class="btn-tab aktif" onclick="filterBento('semua', this)">Semua</button>
+            <button class="btn-tab" onclick="filterBento('suasana', this)">Suasana</button>
+            <button class="btn-tab" onclick="filterBento('sajian', this)">Sajian</button>
+            <button class="btn-tab" onclick="filterBento('momen', this)">Momen</button>
+        </div>
+
+        <!-- Grid Kolase Asimetris (Bento Grid) -->
+        <div class="grid-bento" id="wadah-bento">
+            <!-- Foto 1: Tinggi di Kiri Atas (Span 2 Baris) -->
+            <div class="item-bento item-tinggi" data-kategori="suasana" data-judul="Tempat Area Harsa Bhavana" onclick="bukaLightboxBento(this)">
+                <img src="gambar/tempat hb.jpg" alt="Pendopo Utama Kayu Jati">
+                <span class="badge-bento">Suasana</span>
+            </div>
+
+            <!-- Foto 2: Melebar di Kanan Atas -->
+            <div class="item-bento item-lebar" data-kategori="momen" data-judul="Kebersamaan Di Harsa Bhavana" onclick="bukaLightboxBento(this)">
+                <img src="gambar/kebersamaan2.jpg" alt="Kebersamaan Keluarga Besar">
+                <span class="badge-bento">Kebersamaan</span>
+            </div>
+
+            <!-- Foto 3: Melebar di Kanan Tengah -->
+            <div class="item-bento item-lebar" data-kategori="sajian" data-judul="Nasi Bakar Wangi Kemangi" onclick="bukaLightboxBento(this)">
+                <img src="gambar/kuliner1.jpg" alt="Nasi Bakar Wangi Kemangi">
+                <span class="badge-bento">Kuliner</span>
+            </div>
+
+            <!-- Foto 4: Baris Bawah Kiri -->
+            <div class="item-bento" data-kategori="sajian" data-judul="Ayam Bakar Bumbu Rempah" onclick="bukaLightboxBento(this)">
+                <img src="gambar/ayam bakar.jpg" alt="Ayam Bakar Bumbu Rempah">
+                <span class="badge-bento">Sajian</span>
+            </div>
+
+            <!-- Foto 5: Baris Bawah Tengah -->
+            <div class="item-bento" data-kategori="suasana" data-judul="Wedangan Hangat Bapak" onclick="bukaLightboxBento(this)">
+                <img src="gambar/suasana.jpg" alt="Suasana Tempat">
+                <span class="badge-bento">Suasana</span>
+            </div>
+
+            <!-- Foto 6: Baris Bawah Kanan -->
+            <div class="item-bento" data-kategori="sajian" data-judul="Wedang Uwuh" onclick="bukaLightboxBento(this)">
+                <img src="gambar/uwuh.jpg" alt="Wedang Uwuh">
+                <span class="badge-bento">Wedangan</span>
+            </div>
+
+             <div class="item-bento" data-kategori="momen" data-judul="Area Taman & Teras Belakang" onclick="bukaLightboxBento(this)">
+                <img src="gambar/kebersamaan1.jpg" alt="Moment di Harsa Bhavana">
+                <span class="badge-bento">Moment</span>
+            </div>
+
+             <div class="item-bento" data-kategori="suasana" data-judul="Area Taman & Teras Belakang" onclick="bukaLightboxBento(this)">
+                <img src="gambar/suasana1.jpg" alt="Area Taman & Teras Belakang">
+                <span class="badge-bento">Suasana</span>
+            </div>
+
+             <div class="item-bento" data-kategori="suasana" data-judul="Tempat Harsa Bhavana" onclick="bukaLightboxBento(this)">
+                <img src="gambar/suasana2.jpg" alt="Suasana Tempat">
+                <span class="badge-bento">Suasana</span>
+            </div>
+
+             <div class="item-bento" data-kategori="sajian" data-judul="Minuman Es Harsa Bhavana" onclick="bukaLightboxBento(this)">
+                <img src="gambar/teh serai.jpg" alt="Teh Serai">
+                <span class="badge-bento">Minuman</span>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- POP-UP LIGHTBOX (Muncul saat foto diklik) -->
+    <div id="lightbox" class="modal-lightbox" onclick="tutupLightbox()">
+        <span class="tombol-tutup">&times;</span>
+        <img id="gambar-lightbox" src="" alt="">
+        <p id="teks-lightbox"></p>
+    </div>
+
+    <!-- FOOTER (Sama persis dengan halaman lainnya) -->
+    <footer class="footer-utama">
+        <div class="pembatas-ornamen">
+            <img src="gambar/ornamen bawah remove.png" alt="Pembatas Ornamen">
+        </div>
+
+        <div class="footer-konten">
+            <div class="footer-kolom">
+                <h4>Harsa Bhavana</h4>
+                <p>Kami hadir sebagai penyedia sajian masakan ibu dan minuman bapak. Berbasis di area Salatiga, kami memfasilitasi Wi-Fi, tempat yang nyaman untuk sekeluarga.</p>
+            </div>
+            <div class="footer-kolom">
+                <h4>Kontak Kami</h4>
+                <div class="item-kontak">
+                    <span class="ikon"><img src="gambar/whatsApp.webp" alt=""></span>
+                    <div><strong>WhatsApp :</strong><p>+62 811-2880-1989</p></div>
+                </div>
+                <div class="item-kontak">
+                    <span class="ikon"><img src="gambar/telepon.webp" alt=""></span>
+                    <div><strong>Telepon :</strong><p>+62 811-2880-1989</p></div>
+                </div>
+                <div class="item-kontak">
+                    <span class="ikon"><img src="gambar/email.webp" alt=""></span>
+                    <div><strong>Email :</strong><p>harsabhavana@gmail.com</p></div>
+                </div>
+            </div>
+            <div class="footer-kolom">
+                <h4>Alamat :</h4>
+                <p>Jl.Jendral Sudirman No.248, Gendongan, Kec. Tingkir, Kota Salatiga, Jawa Tengah 50372</p>
+                <div class="sosmed">
+                    <a href="https://instagram.com" target="_blank" title="Instagram"><img src="gambar/instagram.webp" alt="Instagram"></a>
+                    <a href="https://tiktok.com" target="_blank" title="TikTok"><img src="gambar/tiktok.webp" alt="TikTok"></a>
+                    <a href="https://youtube.com" target="_blank" title="YouTube"><img src="gambar/yt  remove.png" alt="YouTube"></a>
+                    <a href="https://facebook.com" target="_blank" title="Facebook"><img src="gambar/facebook remove.png" alt="Facebook"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bawah">
+            <p>&copy; 2026 Harsa Bhavana. All Rights Reserved.</p>
+            <p class="desainer">Design by Salmaa Aulia Wardhani</p>
+        </div>
+    </footer>
+
+    <!-- Script Filter Kategori & Lightbox Pop-up -->
+    <script>
+        function filterBento(kategori, tombol) {
+            document.querySelectorAll('.btn-tab').forEach(btn => btn.classList.remove('aktif'));
+            tombol.classList.add('aktif');
+
+            const wadah = document.getElementById('wadah-bento');
+            const semuaItem = document.querySelectorAll('.item-bento');
+
+            // Jika memilih filter tertentu, ubah grid menjadi seragam agar tidak bolong
+            if (kategori === 'semua') {
+                wadah.classList.remove('mode-filter');
+            } else {
+                wadah.classList.add('mode-filter');
+            }
+
+            semuaItem.forEach(item => {
+                if (kategori === 'semua' || item.getAttribute('data-kategori') === kategori) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        function bukaLightboxBento(elemen) {
+            const imgSrc = elemen.querySelector('img').src;
+            const judul = elemen.getAttribute('data-judul');
+            document.getElementById('gambar-lightbox').src = imgSrc;
+            document.getElementById('teks-lightbox').innerText = judul;
+            document.getElementById('lightbox').style.display = 'flex';
+        }
+
+        function tutupLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

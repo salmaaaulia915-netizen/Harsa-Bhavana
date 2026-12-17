@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Harsa Bhavana</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="gabungan navbar-polos">
+        <div class="foto">
+            <img src="gambar/logo_remove.png" alt="Logo Harsa Bharva">
+            <div class="teks-logo">
+                <h3>Harsa Bharva</h3>
+                <p>Rumah Makan Nusantara</p>
+            </div>
+        </div>
+        <div class="judul">
+            <a href="beranda.html" class="beranda">BERANDA</a>
+            <a href="menu.html" class="menu1">MENU</a>
+            <a href="kontak.html" class="kontak">KONTAK</a>
+            <a href="galery.html" class="galery">GALERY</a>
+        </div>
+    </div>
+
+     <main class="halaman-menu">
+        <!-- Header Judul & Ornamen -->
+        <div class="header-katalog">
+            <div class="judul-katalog-wrap">
+                <img src="gambar/kembang kiri menu remove.png" alt="" class="ornamen-katalog">
+                <h1>Daftar Menu Hidangan</h1>
+                <img src="gambar/kembang kanan menu remove.png" alt="" class="ornamen-katalog">
+            </div>
+            
+             <div class="subjudul-wrap">
+             <img src="gambar/garis kiri remove.png" alt="" class="ornamen-subjudul">
+             <p class="subjudul-katalog">MASAKAN IBU &amp; WEDANGAN BAPAK</p>
+            <img src="gambar/garis kanan remove.png" alt="" class="ornamen-subjudul">
+          </div>
+        </div>
+
+        <!-- Tab Filter Kategori -->
+        <div class="tab-kategori">
+            <button class="btn-tab aktif" onclick="filterMenu('semua', this)">Semua Menu</button>
+            <button class="btn-tab" onclick="filterMenu('makanan', this)">Makanan Utama</button>
+            <button class="btn-tab" onclick="filterMenu('minuman', this)">Wedangan &amp; Minuman</button>
+            <button class="btn-tab" onclick="filterMenu('camilan', this)">Camilan</button>
+        </div>
+
+
+        <!-- Grid Kartu Menu 3 Kolom -->
+        <div class="grid-katalog-menu">
+            <!-- Kartu Induk 1: Aneka Nasi Bakar -->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/nasi bakar salma.jpg" alt="Aneka Nasi Bakar">
+    </div>
+    <div class="isi-kartu">
+        <h4>Aneka Nasi Bakar</h4>
+        <p class="deskripsi-menu">Nasi berbumbu rempah warisan leluhur yang dipadukan dengan berbagai pilihan isian</p>
+        
+        <!-- Daftar Varian & Harga -->
+        <div class="daftar-varian">
+             <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Bakar Ayam Sisit Bali</span>
+            <small class="ket-varian">Nasi rempah dengan ayam sisit khas Bali</small>
+        </div>
+        <strong>Rp 16.000</strong>
+    </div>
+             <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Bakar Tongkol Pedas</span>
+            <small class="ket-varian">Nasi rempah dengan ikan tongkol pedas</small>
+        </div>
+        <strong>Rp 16.000</strong>
+    </div>
+            <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Bakar Maruki</span>
+            <small class="ket-varian">Nasi Bakar Ayam Sisit Bali &amp; Tongkol Pedas</small>
+        </div>
+        <strong>Rp 20.000</strong>
+    </div>
+            <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Bakar Komplit</span>
+            <small class="ket-varian">Nasi bayar tongkol ayam + telur asin</small>
+        </div>
+        <strong>Rp 22.000</strong>
+    </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+
+    <!-- Gandul -->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/nasi gandul salma.jpg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Gandul Pati</h4>
+        <p class="deskripsi-menu">Perpaduan bumbu rempah warisan leluhur, gurihnya santan, manisnya kecap manis otentik</p>
+        
+        <div class="daftar-varian">
+            <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Gandul Komplit</span>
+            <small class="ket-varian">Nasi Putih + Daging Sapi &amp; Kuah Gandul + Telur + Tempe Goreng</small>
+        </div>
+        <strong>Rp 30.000</strong>
+        </div>
+             <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Gandul Jeroan</span>
+            <small class="ket-varian">Nasi Putih + Daging Sapi &amp; Kuah Gandul + Jeroan (Babat/Kikil/Paru Limpa)</small>
+        </div>
+        <strong>Rp 30.000</strong>
+    </div>
+            <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Gandul Telur</span>
+            <small class="ket-varian">Nasi Putih + Daging Sapi &amp; Kuah Gandul + Telur</small>
+        </div>
+        <strong>Rp 27.000</strong>
+    </div>
+            <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Gandul</span>
+            <small class="ket-varian">Nasi Putih + Daging Sapi &amp; Kuah Gandul</small>
+        </div>
+        <strong>Rp 23.000</strong>
+    </div>
+
+    <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Gandul Daging</span>
+            <small class="ket-varian">Daging Sapi &amp; Kuah Gandul</small>
+        </div>
+        <strong>Rp 20.000</strong>
+    </div>
+
+    <div class="baris-varian">
+                <span></span>
+                <strong></strong>
+            </div>
+
+    <div class="baris-varian">
+                <span>Extra Daging</span>
+                <strong>Rp 8.000</strong>
+            </div>
+
+            <div class="baris-varian">
+                <span>Sate Paru/Limpa/Babat/Kikil/Usus</span>
+                <strong>Rp 10.000</strong>
+            </div>
+
+            <div class="baris-varian">
+                <span>Tahu Bacem</span>
+                <strong>Rp 5.000</strong>
+            </div>
+
+            <div class="baris-varian">
+                <span>Telur</span>
+                <strong>Rp 5.000</strong>
+            </div>
+
+
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+
+<!-- Kartu Induk 2: Rawon Spesial -->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/rawon salma.jpg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Rawon Sapi</h4>
+        <p class="deskripsi-menu">Rasakan masakan tertua Jawa Timur yang menggunakan kluwek dan rempah otentik</p>
+        
+        <div class="daftar-varian">
+            <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Rawon Komplit</span>
+            <small class="ket-varian">Nasi Putih + Rawon Daging Sapi + Telur Asin + Kerupuk</small>
+        </div>
+        <strong>Rp 28.000</strong>
+    </div>
+           <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Rawon</span>
+            <small class="ket-varian">Nasi Putih + Rawon Daging Sapi</small>
+        </div>
+        <strong>Rp 24.000</strong>
+    </div>
+           <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Rawon</span>
+            <small class="ket-varian">Rawon Daging Sapi</small>
+        </div>
+        <strong>Rp 20.000</strong>
+    </div>
+
+        <div class="baris-varian">
+            <span></span>
+            <strong></strong>
+        </div>
+            <div class="baris-varian">
+                <span>Extra Dading</span>
+                <strong>Rp 8.000</strong>
+            </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+
+<!--AYAM GORENG-->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/nasi ayam goreng.jpg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Ayam Goreng</h4>
+        
+        <div class="daftar-varian">
+            <div class="baris-varian">
+                <span>Nasi Ayam Goreng</span>
+                <strong>Rp 30.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Ayam Goreng Dada/Paha</span>
+                <strong>Rp 25.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Nasi Ayam Goreng Lengkuas</span>
+                <strong>Rp 32.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Ayam Goreng Paha/Dada Lengkuas</span>
+                <strong>Rp 27.000</strong>
+            </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+
+<!--SAMBEL TUMPANG-->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/tumpang.jpg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Sambel Tumpang</h4>
+        
+        <div class="daftar-varian">
+            <div class="baris-varian">
+                <span>Nasi Sambel Tumpang</span>
+                <strong>Rp 27.000</strong>
+            </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+
+<!--Nasi mangut-->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/mangut.jpg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Nasi Mangut</h4>
+        <p class="deskripsi-menu">Menu klasik ikan asap berselimut kuah santan berbumbu rempah tradisional yang pedas gurih</p>
+        
+        <div class="daftar-varian">
+             <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Mangut Ikan P &amp; Manyung</span>
+            <small class="ket-varian">Nasi Putih + Mangut Ikan Pari dan Manyung</small>
+        </div>
+        <strong>Rp 32.000</strong>
+    </div>
+             <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Mangut Ikan P/Manyung</span>
+            <small class="ket-varian">Nasi Putih + Mangut Ikan Pari / Manyung</small>
+        </div>
+        <strong>Rp 24.000</strong>
+    </div>
+            <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Mangut Ikan P &amp; Manyung</span>
+            <small class="ket-varian">Mangut Ikan Pari dan Manyung</small>
+        </div>
+        <strong>Rp 28.000</strong>
+    </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+<!--NASI SAMBAL IKAN-->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/nasi sambal ikan asap.jpg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Nasi Sambal Ikan Asap</h4>
+        <p class="deskripsi-menu">Perpaduan nikmat ikan pari/manyung asap berbalut sambal gurih pedas</p>
+        
+        <div class="daftar-varian">
+             <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Sambal Ikan P</span>
+            <small class="ket-varian">Nasi Putih + Ikan Pari Asap + Sambal dan Sayur Bening</small>
+        </div>
+        <strong>Rp 27.000</strong>
+    </div>
+             <div class="baris-varian">
+        <div class="nama-varian-wrap">
+            <span>Nasi Sambal Manyung</span>
+            <small class="ket-varian">Nasi Putih + Ikan Pari Asap + Sambal + Sayur Bening</small>
+        </div>
+        <strong>Rp 27.000</strong>
+    </div>
+    <div class="baris-varian">
+        <span></span>
+        <strong></strong>
+    </div>
+            <div class="baris-varian">
+                <span>Extra Pete</span>
+                <strong>Rp 5.000</strong>
+            </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+<!--AYAM BAKAR-->
+<div class="kartu-menu" data-kategori="makanan">
+    <div class="foto-kartu">
+        <img src="gambar/ayam taliwang.jpg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Ayam Bakar Taliwang</h4>
+        <p class="deskripsi-menu">Ayam bakar khas Lombok dengan bumbu rempah pilihan</p>
+        
+        <div class="daftar-varian">
+            <div class="baris-varian">
+                <span>Ayam Bakar Taliwang</span>
+                <strong>Rp 28.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Nasi Ayam Bakar Taliwang</span>
+                <strong>Rp 33.000</strong>
+            </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+           
+
+           
+            <!--REMPAH-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/rempah kunyit.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Wedang Rempah</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Rempah Kencur</span>
+                     <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Secang</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Lestari</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Kunyit</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Jinten</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Alang</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Ketumbar</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Lengkuas</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rempah Temulawak</span>
+                <strong>Rp 17.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+             <!--WEDANG JAHE-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/wedang jahe.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Wedang Jahe</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Wedang Jahe Jeruk</span>
+                     <strong>Rp 14.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Jahe Serai</span>
+                <strong>Rp 11.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Jahe Susu</span>
+                <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Jahe Jeruk Nipis</span>
+                <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Jahe Kencur Jeruk Serai (JKJS)</span>
+                <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Jahe Susu Koling</span>
+                <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Uwuh</span>
+                <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Uwuh Telang</span>
+                <strong>Rp 14.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+            
+              <!--TAPE KETAN-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/tape ketan.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Tape Ketan</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Wedang Tape Ketan</span>
+                     <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Susu Tape</span>
+                <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang COR</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Susu Tape Ketan</span>
+                <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Coklat Tape Ketan</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Coklat Tape Ketan Koling</span>
+                <strong>Rp 20.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Tape Ketan Pandan Koling</span>
+                <strong>Rp 19.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Telang Tape Koling</span>
+                <strong>Rp 19.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+             <!--TAPE SINGKONG-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/tape singkong.jpeg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Tape Singkong</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Es Tape Singkong</span>
+                     <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es TapeSi Susu</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es TapeSi Koling</span>
+                <strong>Rp 19.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es TapeSi Susu Koling</span>
+                <strong>Rp 20.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Wedang Tape Singkong</span>
+                <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Juice Tape Singkong</span>
+                <strong>Rp 18.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+             <!--MILO-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/milo.jpeg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Milo &amp; Coklat</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Milo</span>
+                     <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Milo Float</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Milo Dino</span>
+                <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Coklat</span>
+                <strong>Rp 13.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Coklat Float</span>
+                <strong>Rp 19.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Coklat Susu</span>
+                <strong>Rp 15.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+             <!--Jus-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/jus.jpeg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Jus</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Jus Nanas Madu</span>
+                     <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Jus Sirsak</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Jus Strawberry</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Jus Kiwi</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Jus KiwiBerry</span>
+                <strong>Rp 22.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Hawaiianas</span>
+                <strong>Rp 24.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+             <!--KOPI-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/kopi.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Kopi Nusantara</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Kopi Tubruk Salatiga</span>
+                     <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Kopi Tubruk Robusta</span>
+                <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Kopi Tubruk Arabica</span>
+                <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Kopi Rempah Harsa</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Kopi Tubruk Susu</span>
+                <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Americano</span>
+                <strong>Rp 19.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>KopiCoco</span>
+                <strong>Rp 24.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Orange Americano</span>
+                <strong>Rp 22.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Lychee Americano</span>
+                <strong>Rp 22.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+            <!--Lychee-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/lychee.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Lychee</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Es Leci</span>
+                     <strong>Rp 19.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Lychee Tea</span>
+                <strong>Rp 22.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Telang Leci</span>
+                <strong>Rp 20.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Lychee Soda</span>
+                <strong>Rp 22.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+            <!--JERUK-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/jeruk.jpeg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Jeruk</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Magic Tea</span>
+                     <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Sari Segar</span>
+                <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Jeruk Peras</span>
+                <strong>Rp 11.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Es Jeruk Selasih</span>
+                <strong>Rp 12.000</strong>
+            </div>
+             <div class="baris-varian">
+                <span>Es Jeruk Nipis</span>
+                <strong>Rp 10.000</strong>
+            </div>
+             <div class="baris-varian">
+                <span>Es Jeruk Nipis Selasih</span>
+                <strong>Rp 12.000</strong>
+            </div>
+             <div class="baris-varian">
+                <span>Es Lemon Tea</span>
+                <strong>Rp 10.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+             <!--TEH-->
+          <div class="kartu-menu" data-kategori="minuman">
+                <div class="foto-kartu">
+                    <img src="gambar/teh.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Teh</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Teh Rosella</span>
+                     <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Teh Hijau Serai</span>
+                <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Teh Hijau Jeruk Serai</span>
+                <strong>Rp 14.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Teh Hijau Susu</span>
+                <strong>Rp 14.000</strong>
+            </div>
+             <div class="baris-varian">
+                <span>Teh Bunga Telang</span>
+                <strong>Rp 12.000</strong>
+            </div>
+             <div class="baris-varian">
+                <span>Teh Jahe Serai</span>
+                <strong>Rp 12.000</strong>
+            </div>
+             <div class="baris-varian">
+                <span>Teh Tubruk</span>
+                <strong>Rp 6.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Teh Tubruk Gula Batu</span>
+                <strong>Rp 8.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Teh Tubruk Serai</span>
+                <strong>Rp 10.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Teh Kampul</span>
+                <strong>Rp 9.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Teh Selasih</span>
+                <strong>Rp 9.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+
+             <!--ROTI PANGGANG-->
+          <div class="kartu-menu" data-kategori="camilan">
+                <div class="foto-kartu">
+                    <img src="gambar/ropang.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Roti Panggang</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Ropang Meses</span>
+                     <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Ropang Gula Pasir</span>
+                <strong>Rp 12.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Ropang Keju</span>
+                <strong>Rp 15.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Ropang Milo</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Ropang Meses Keju</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span></span>
+                <strong></strong>
+            </div>
+            <div class="baris-varian">
+                <span>Extra Toping Ice Cream Vaanila</span>
+                <strong>Rp 7.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+
+
+             <!--TAPE BAKAR-->
+          <div class="kartu-menu" data-kategori="camilan">
+                <div class="foto-kartu">
+                    <img src="gambar/taba.jpeg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Tape Bakar</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Taba Ori</span>
+                     <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Taba Keju</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Taba Meses</span>
+                <strong>Rp 18.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Taba Meses Keju</span>
+                <strong>Rp 19.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+             <!--FF-->
+          <div class="kartu-menu" data-kategori="camilan">
+                <div class="foto-kartu">
+                    <img src="gambar/ff.jpeg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>French Fries</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Original</span>
+                     <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Cheese</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Barbeque</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Cheesy Sweet Potato</span>
+                <strong>Rp 20.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+
+             <!--ES KRIM-->
+
+<div class="kartu-menu" data-kategori="camilan">
+    <div class="foto-kartu">
+        <img src="gambar/es krim.jpeg" alt="Rawon Khas Harsa">
+    </div>
+    <div class="isi-kartu">
+        <h4>Ice Cream</h4>
+        
+        <div class="daftar-varian">
+            <div class="baris-varian">
+                <span>Ice Cream Goreng</span>
+                <strong>Rp 22.000</strong>
+            </div>
+        </div>
+
+        <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+    </div>
+</div>
+
+
+             <!--Gorengan-->
+          <div class="kartu-menu" data-kategori="camilan">
+                <div class="foto-kartu">
+                    <img src="gambar/gorengan.jpg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Gorengan</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Singkong</span>
+                     <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Singkong Keju</span>
+                <strong>Rp 19.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Mendoan</span>
+                <strong>Rp 16.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Timus Ungu</span>
+                <strong>Rp 17.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Gemblong</span>
+                <strong>Rp 16.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+
+
+
+             <!--RONDA ROYAL-->
+          <div class="kartu-menu" data-kategori="camilan">
+                <div class="foto-kartu">
+                    <img src="gambar/rondo.jpeg" alt="Wedang Uwuh Komplit">
+                </div>
+                <div class="isi-kartu">
+                    <h4>Rondo Royal</h4>
+
+                     <div class="daftar-varian">
+                         <div class="baris-varian">
+                         <span>Rondo Royal Bakar</span>
+                     <strong>Rp 20.000</strong>
+            </div>
+            <div class="baris-varian">
+                <span>Rondo Royal Ori</span>
+                <strong>Rp 18.000</strong>
+            </div>
+        </div>
+
+                     <a href="https://wa.me" target="_blank" class="btn-pesan-penuh">Pesan Menu Ini</a>
+                </div>
+            </div>
+        </div>
+
+
+       
+
+   
+</div>
+         
+    </main>
+
+    <!-- FOOTER (Sama persis seperti beranda) -->
+    <!-- Baris Hak Cipta Hijau Tua -->
+    <footer class="footer-utama">
+    <!-- 1. Garis ornamen di paling atas -->
+    <div class="pembatas-ornamen">
+        <img src="gambar/ornamen bawah remove.png" alt="Pembatas Ornamen">
+    </div>
+
+    <!-- 2. Tiga kolom footer lengkap -->
+    <div class="footer-konten">
+        <!-- Kolom 1: Deskripsi -->
+        <div class="footer-kolom">
+            <h4>Harsa Bhavana</h4>
+            <p>Kami hadir sebagai penyedia sajian masakan ibu dan minuman bapak. Berbasis di area Salatiga, kami memfasilitasi Wi-Fi, tempat yang nyaman untuk sekeluarga.</p>
+        </div>
+
+        <!-- Kolom 2: Kontak Kami -->
+        <div class="footer-kolom">
+            <h4>Kontak Kami</h4>
+            <div class="item-kontak">
+                <span class="ikon"><img src="gambar/whatsApp.webp" alt=""></span>
+                <div>
+                    <strong>WhatsApp :</strong>
+                    <p>+62 811-2880-1989</p>
+                </div>
+            </div>
+            <div class="item-kontak">
+                <span class="ikon"><img src="gambar/telepon.webp" alt=""></span>
+                <div>
+                    <strong>Telepon :</strong>
+                    <p>+62 811-2880-1989</p>
+                </div>
+            </div>
+            <div class="item-kontak">
+                <span class="ikon"><img src="gambar/email.webp" alt=""></span>
+                <div>
+                    <strong>Email :</strong>
+                    <p>harsabhavana@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kolom 3: Alamat & Sosial Media -->
+        <div class="footer-kolom">
+            <h4>Alamat :</h4>
+            <p>Jl.Jendral Sudirman No.248, Gendongan, Kec. Tingkir, Kota Salatiga, Jawa Tengah 50372</p>
+            <div class="sosmed">
+                <a href="https://www.instagram.com/harsa.bhavana/" target="_blank" title="Instagram">
+                    <img src="gambar/instagram.webp" alt="Instagram">
+                </a>
+                <a href="https://www.tiktok.com/@harsa.bhavana?lang=id-ID" target="_blank" title="TikTok">
+                    <img src="gambar/tiktok.webp" alt="TikTok">
+                </a>
+                <a href="https://www.youtube.com/@harsabhavana" target="_blank" title="YouTube">
+                    <img src="gambar/yt  remove.png" alt="YouTube">
+                </a>
+                <a href="https://www.facebook.com/p/Harsa-Bhavana-61594162075549/" target="_blank" title="Facebook">
+                    <img src="gambar/facebook remove.png" alt="Facebook">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Baris Hak Cipta Hijau Tua -->
+    <div class="footer-bawah">
+        <p>&copy; 2026 Harsa Bhavana. All Rights Reserved.</p>
+        <p class="desainer">Design by Salmaa Aulia Wardhani</p>
+    </div>
+</footer>
+
+
+
+     <!-- Script sederhana agar tombol tab kategori berfungsi -->
+    <script>
+        function filterMenu(kategori, tombol) {
+            // Mengubah warna tombol yang aktif
+            document.querySelectorAll('.btn-tab').forEach(btn => btn.classList.remove('aktif'));
+            tombol.classList.add('aktif');
+
+            // Menampilkan/menyembunyikan kartu sesuai kategori
+            document.querySelectorAll('.kartu-menu').forEach(kartu => {
+                if (kategori === 'semua' || kartu.getAttribute('data-kategori') === kategori) {
+                    kartu.style.display = 'flex';
+                } else {
+                    kartu.style.display = 'none';
+                }
+            });
+        }
+    </script>            
+
+
+</body>
+</html>
